@@ -165,7 +165,7 @@
 
   /* FOOTER */
   footer{background:var(--sage-deep);color:#cfd4c3;padding:64px 0 28px}
-  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px}
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:50px}
   @media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:40px;text-align:center}}
   .footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px}
   .footer-brand img{height:40px;width:auto;filter:brightness(0) invert(1);opacity:.9}
@@ -215,6 +215,7 @@
   @media(prefers-reduced-motion:reduce){
     #floral-layer .floral-strip{will-change:auto}
   }
+  [hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -239,7 +240,7 @@
       <a href="#concierge">Concierge Care</a>
       <a href="#provider">Provider</a>
       <a href="#first-visit">First Visit</a>
-      <a href="#location">Location</a>
+      <a href="#location" hidden data-placeholder>Location</a>
       <a href="#book" class="btn">Book Appointment</a>
     </div>
   </div>
@@ -380,7 +381,7 @@
 </section>
 
 <!-- TESTIMONIALS -->
-<section style="background:var(--cream-warm)" id="testimonials">
+<section style="background:var(--cream-warm)" id="testimonials" hidden data-placeholder>
   <div class="wrap">
     <p class="eyebrow reveal" style="text-align:center">Patient Stories</p>
     <h2 class="reveal" style="text-align:center;font-size:clamp(1.9rem,4vw,2.6rem)">Don't Take Our Word For It</h2>
@@ -405,8 +406,8 @@
         <ul>
           <li>New patients welcome</li>
           <li>Confirmation within one business day</li>
-          <li>[Insurance / payment info, confirm with Gregorie]</li>
-          <li>Questions first? Call [phone] or email [email]</li>
+          <li hidden data-placeholder>[Insurance / payment info, confirm with Gregorie]</li>
+          <li hidden data-placeholder>Questions first? Call [phone] or email [email]</li>
         </ul>
       </div>
       <form id="bookForm" class="reveal" novalidate>
@@ -419,7 +420,7 @@
             <option value="">Select one…</option>
             <option>New Patient Visit</option>
             <option>Follow-Up Visit</option>
-            <option>[Other offering]</option>
+            <option hidden data-placeholder disabled>[Other offering]</option>
           </select>
         </div>
         <div class="field"><label for="date">Preferred Date</label><input id="date" name="date" type="date" required></div>
@@ -441,7 +442,7 @@
 </section>
 
 <!-- LOCATION -->
-<section id="location">
+<section id="location" hidden data-placeholder>
   <div class="wrap">
     <div class="divider"><svg viewBox="0 0 70 22"><path d="M0 11 H25 M45 11 H70 M35 2 Q28 11 35 20 Q42 11 35 2"/></svg></div>
     <p class="eyebrow reveal" style="text-align:center">Visit Us</p>
@@ -503,11 +504,11 @@
           <li><a href="#concierge">Concierge Care</a></li>
           <li><a href="#provider">Provider</a></li>
           <li><a href="#first-visit">First Visit</a></li>
-          <li><a href="#location">Location</a></li>
+          <li hidden data-placeholder><a href="#location">Location</a></li>
           <li><a href="#book">Book Appointment</a></li>
         </ul>
       </div>
-      <div class="footer-col">
+      <div class="footer-col" hidden data-placeholder>
         <h4>Contact</h4>
         <ul>
           <li><a href="tel:">[Phone number]</a></li>
